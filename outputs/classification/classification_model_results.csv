@@ -1,0 +1,10 @@
+Combination,Model,Scaler,Best_Params,Accuracy,Precision,Recall,F1_Score
+Random Forest (none),Random Forest,none,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_split': 10, 'n_estimators': 200}",0.8737657091561939,0.7703814510097232,0.8012446518864255,0.7855100095328885
+Random Forest (standard),Random Forest,standard,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_split': 10, 'n_estimators': 200}",0.8735412926391383,0.7698056801195815,0.8012446518864255,0.7852105965313513
+Random Forest (minmax),Random Forest,minmax,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_split': 10, 'n_estimators': 200}",0.8734290843806104,0.7709350356740519,0.7985219758848697,0.784486052732136
+Decision Tree (standard),Decision Tree,standard,"{'max_depth': 5, 'min_samples_split': 10}",0.8507630161579892,0.7019199479336153,0.838973162193699,0.764351523742027
+Decision Tree (minmax),Decision Tree,minmax,"{'max_depth': 5, 'min_samples_split': 10}",0.8507630161579892,0.7019199479336153,0.838973162193699,0.764351523742027
+Decision Tree (none),Decision Tree,none,"{'max_depth': 5, 'min_samples_split': 10}",0.8507630161579892,0.7019199479336153,0.838973162193699,0.764351523742027
+KNN (none),KNN,none,"{'n_neighbors': 11, 'weights': 'uniform'}",0.8646768402154399,0.8248453117563065,0.6740567872423182,0.7418664383561644
+KNN (minmax),KNN,minmax,"{'n_neighbors': 11, 'weights': 'distance'}",0.8421229802513465,0.7963340122199593,0.6083236094904706,0.6897464167585446
+KNN (standard),KNN,standard,"{'n_neighbors': 11, 'weights': 'distance'}",0.83987881508079,0.7933333333333333,0.6017113963438351,0.6843618668436187

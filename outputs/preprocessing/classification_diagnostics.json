@@ -1,0 +1,73 @@
+{
+  "raw_rows": 122606,
+  "rows_with_total_reviews_ge_20": 44558,
+  "rows_after_feature_dropna": 44558,
+  "dropped_after_feature_dropna": 0,
+  "target": "success_binary",
+  "min_total_reviews": 20,
+  "feature_columns": [
+    "pca_pc1",
+    "price_log",
+    "supported_language_count",
+    "windows",
+    "mac",
+    "linux",
+    "dlc_count_log",
+    "release_year",
+    "genre_indie",
+    "genre_adventure",
+    "genre_action",
+    "genre_casual",
+    "genre_simulation",
+    "genre_strategy",
+    "genre_rpg",
+    "genre_free_to_play",
+    "genre_early_access",
+    "genre_sports",
+    "genre_racing",
+    "genre_massively_multiplayer",
+    "genre_utilities",
+    "genre_design_and_illustration",
+    "genre_violent"
+  ],
+  "top_genres": [
+    "indie",
+    "adventure",
+    "action",
+    "casual",
+    "simulation",
+    "strategy",
+    "rpg",
+    "free_to_play",
+    "early_access",
+    "sports",
+    "racing",
+    "massively_multiplayer",
+    "utilities",
+    "design_and_illustration",
+    "violent"
+  ],
+  "target_summary": {
+    "count": 44558.0,
+    "mean": 0.28845549620719063,
+    "std": 0.45304914672695623,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 1.0,
+    "max": 1.0
+  },
+  "pca_diagnostics": {
+    "pca_input_columns": [
+      "positive_log",
+      "recommendations_log",
+      "playtime_log"
+    ],
+    "explained_variance_ratio_pc1": 0.8220464103439521,
+    "pca_loadings": {
+      "positive_log": 0.5934546667472841,
+      "recommendations_log": 0.5911124447654539,
+      "playtime_log": 0.5462578476866746
+    }
+  }
+}

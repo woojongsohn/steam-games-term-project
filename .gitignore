@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+data/raw/*.csv
+data/raw/*.zip
+outputs/classification/best_classification_model.pkl
+outputs/mpl_cache/
